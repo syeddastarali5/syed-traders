@@ -206,7 +206,8 @@ const SHOP_IMAGES = [
 // =========================================================
 // key = chota unique naam (products mein yahi use hota hai) | label = screen par naam | graphic = tile ki drawing
 // graphic options: tower, board, combo, psu, ram, ssd, monitor, cpu, lot
-const CATEGORIES = [
+
+/*const CATEGORIES = [
   { key: "pcs",   label: "Branded PCs",    graphic: "tower" },
   { key: "mb",    label: "Motherboards",   graphic: "board" },
   { key: "combo", label: "Casing + Board", graphic: "combo" },
@@ -216,7 +217,19 @@ const CATEGORIES = [
   { key: "led",   label: "LED Monitors",   graphic: "monitor" },
   { key: "bulk",  label: "Bulk Lots",      graphic: "lot" },
 ];
+*/
 
+const CATEGORIES = [
+  { key: "pcs",   label: "Branded PCs",    graphic: "tower",   imagePath: "optiplex-7010-tower.jpg" },
+  { key: "mb",    label: "Motherboards",   graphic: "board",   imagePath: "optiplex-9020-board.jpg" },
+  { key: "combo", label: "Casing + Board", graphic: "combo",   imagePath: "optiplex-9020-combo.jpg" },
+  { key: "cpu",   label: "Core i5 / i7",   graphic: "cpu",     imagePath: "core-i7-4790-cpu.jpg" },
+  { key: "mem",   label: "RAM & SSD",      graphic: "ram",     imagePath: "ddr3-8gb-ram.jpg" },
+  { key: "psu",   label: "Power Supply",   graphic: "psu",     imagePath: "dell-290w-psu.jpg" },
+  { key: "led",   label: "LED Monitors",   graphic: "monitor", imagePath: "dell-19-led-monitor.jpg" },
+  { key: "bulk",  label: "Bulk Lots",      graphic: "lot",     imagePath: "bulk-lot-5x-towers.jpg" },
+];
+  
 // =========================================================
 // # HARDWARE PRODUCTS — ID, IMAGE PATH & PRICE YAHAN SAY CHANGE KARAIN
 // =========================================================
@@ -236,7 +249,7 @@ const CATALOG = [
     specs: "Core i5-3470 • 4GB DDR3 • 250GB HDD • Tower", bundleRule: "Complete tower with CPU, RAM and HDD. Monitor, keyboard and mouse not included.", flashDeal: { ribbon: "SAVE 11%", available: 35, sold: 21 } },
   // ---- ITEM 03 ----
   { id: "03", imagePath: "Optiplex-9010.jpg", name: "Dell OptiPlex 9010 Core i5 3rd Gen", price: 27000, oldPrice: 0, categories: ["pcs", "cpu"], tag: "Complete PC", graphic: "tower",
-    specs: "Core i5-4570 • 4GB DDR3 • 500GB HDD • Small form factor", bundleRule: "Complete SFF PC. Monitor, keyboard and mouse not included.", flashDeal: null },
+    specs: "Core i5-3470 • 4GB DDR3 • 500GB HDD • Small form factor", bundleRule: "Complete SFF PC. Monitor, keyboard and mouse not included.", flashDeal: null },
   // ---- ITEM 04 ----
   { id: "04", imagePath: "optiplex-9020-board.jpg", name: "Original Dell OptiPlex 9020 LGA1150 Motherboard", price: 6500, oldPrice: 0, categories: ["mb"], tag: "Single Part", graphic: "board",
     specs: "LGA1150 • Q87 chipset • DDR3 • Board only", bundleRule: "Motherboard only. No CPU, RAM or casing included.", flashDeal: null },
