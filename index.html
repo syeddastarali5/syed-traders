@@ -188,7 +188,7 @@ const LOOK = {
 // # IMAGE FOLDER & WARRANTY TEXT YAHAN SAY CHANGE KARAIN
 // =========================================================
 const SETTINGS = {
-  imageFolder: "",   // Agar sab images kisi folder mein hain to yahan likhain e.g. "images/". Phir imagePath mein sirf "pc-01.jpg" likhna kaafi hai
+  imageFolder: "images/",   // Agar sab images kisi folder mein hain to yahan likhain e.g. "images/". Phir imagePath mein sirf "pc-01.jpg" likhna kaafi hai
   warrantyText: "7-day testing warranty — check the part at the shop before payment.", // Har product ke modal mein dikhta hai
 };
 
@@ -229,34 +229,34 @@ const CATEGORIES = [
 //          graphic = image na ho to ye drawing | flashDeal = Flash Deals strip mein dikhana ho to {ribbon, available, sold}, warna null
 const CATALOG = [
   // ---- ITEM 01 ----
-  { id: "01", imagePath: "", name: "Dell OptiPlex 9020 Casing + Motherboard Combo", price: 13500, oldPrice: 16500, categories: ["combo", "mb"], tag: "Combo: Casing + Board", graphic: "combo",
+  { id: "01", imagePath: "optiplex-9020-combo.jpg", name: "Dell OptiPlex 9020 Casing + Motherboard Combo", price: 13500, oldPrice: 16500, categories: ["combo", "mb"], tag: "Combo: Casing + Board", graphic: "combo",
     specs: "LGA1150 • Q87 chipset • DDR3 • Original Dell casing", bundleRule: "Casing + motherboard together only. CPU, RAM, SSD and PSU are sold separately.", flashDeal: { ribbon: "SAVE 18%", available: 240, sold: 68 } },
   // ---- ITEM 02 ----
-  { id: "02", imagePath: "", name: "Dell OptiPlex 7010 Tower Core i5 3rd Gen", price: 24500, oldPrice: 27500, categories: ["pcs", "cpu"], tag: "Complete PC", graphic: "tower",
+  { id: "02", imagePath: "optiplex-7010-tower.jpg", name: "Dell OptiPlex 7010 Tower Core i5 3rd Gen", price: 24500, oldPrice: 27500, categories: ["pcs", "cpu"], tag: "Complete PC", graphic: "tower",
     specs: "Core i5-3470 • 4GB DDR3 • 250GB HDD • Tower", bundleRule: "Complete tower with CPU, RAM and HDD. Monitor, keyboard and mouse not included.", flashDeal: { ribbon: "SAVE 11%", available: 35, sold: 21 } },
   // ---- ITEM 03 ----
-  { id: "03", imagePath: "", name: "HP ProDesk 600 G1 SFF Core i5 4th Gen", price: 27000, oldPrice: 0, categories: ["pcs", "cpu"], tag: "Complete PC", graphic: "tower",
+  { id: "03", imagePath: "Optiplex-9010.jpg", name: "Dell OptiPlex 9010 Core i5 3rd Gen", price: 27000, oldPrice: 0, categories: ["pcs", "cpu"], tag: "Complete PC", graphic: "tower",
     specs: "Core i5-4570 • 4GB DDR3 • 500GB HDD • Small form factor", bundleRule: "Complete SFF PC. Monitor, keyboard and mouse not included.", flashDeal: null },
   // ---- ITEM 04 ----
-  { id: "04", imagePath: "", name: "Original Dell OptiPlex 9020 LGA1150 Motherboard", price: 6500, oldPrice: 0, categories: ["mb"], tag: "Single Part", graphic: "board",
+  { id: "04", imagePath: "optiplex-9020-board.jpg", name: "Original Dell OptiPlex 9020 LGA1150 Motherboard", price: 6500, oldPrice: 0, categories: ["mb"], tag: "Single Part", graphic: "board",
     specs: "LGA1150 • Q87 chipset • DDR3 • Board only", bundleRule: "Motherboard only. No CPU, RAM or casing included.", flashDeal: null },
   // ---- ITEM 05 ----
-  { id: "05", imagePath: "", name: "290W Genuine Dell Power Supply (PSU)", price: 3200, oldPrice: 3800, categories: ["psu"], tag: "Single Part", graphic: "psu",
+  { id: "05", imagePath: "dell-290w-psu.jpg", name: "290W Genuine Dell Power Supply (PSU)", price: 3200, oldPrice: 3800, categories: ["psu"], tag: "Single Part", graphic: "psu",
     specs: "290W • Genuine Dell • Tested", bundleRule: "Power supply unit only. No cables beyond the standard set.", flashDeal: { ribbon: "SAVE 16%", available: 120, sold: 54 } },
   // ---- ITEM 06 ----
-  { id: "06", imagePath: "", name: "8GB DDR3 1600MHz Desktop RAM", price: 3400, oldPrice: 4000, categories: ["mem"], tag: "Single Part", graphic: "ram",
+  { id: "06", imagePath: "ddr3-8gb-ram.jpg", name: "8GB DDR3 1600MHz Desktop RAM", price: 3400, oldPrice: 4000, categories: ["mem"], tag: "Single Part", graphic: "ram",
     specs: "8GB • DDR3 • 1600MHz • Desktop", bundleRule: "Single 8GB stick. Buy 2 for dual channel.", flashDeal: { ribbon: "SAVE 15%", available: 300, sold: 90 } },
   // ---- ITEM 07 ----
-  { id: "07", imagePath: "", name: "240GB SATA SSD 2.5 inch", price: 4200, oldPrice: 0, categories: ["mem"], tag: "Single Part", graphic: "ssd",
+  { id: "07", imagePath: "sata-ssd-240gb.jpg", name: "240GB SATA SSD 2.5 inch", price: 4200, oldPrice: 0, categories: ["mem"], tag: "Single Part", graphic: "ssd",
     specs: "240GB • SATA III • 2.5 inch", bundleRule: "SSD only. Mounting bracket and cable not included.", flashDeal: null },
   // ---- ITEM 08 ----
-  { id: "08", imagePath: "", name: "Dell 19 inch LED Monitor (Grade A)", price: 8500, oldPrice: 0, categories: ["led"], tag: "Single Part", graphic: "monitor",
+  { id: "08", imagePath: "dell-19-led-monitor.jpg", name: "Dell 19 inch LED Monitor (Grade A)", price: 8500, oldPrice: 0, categories: ["led"], tag: "Single Part", graphic: "monitor",
     specs: "19 inch • LED • VGA input • Grade A", bundleRule: "Monitor with power and VGA cable.", flashDeal: null },
   // ---- ITEM 09 ----
-  { id: "09", imagePath: "", name: "Bulk Lot: 5x Dell OptiPlex 7010 Core i5 Towers", price: 112500, oldPrice: 122500, categories: ["bulk", "pcs"], tag: "Bulk Lot: 5 Units", graphic: "lot",
+  { id: "09", imagePath: "bulk-lot-5x-towers.jpg", name: "Bulk Lot: 5x Dell OptiPlex 7010 Core i5 Towers", price: 112500, oldPrice: 122500, categories: ["bulk", "pcs"], tag: "Bulk Lot: 5 Units", graphic: "lot",
     specs: "5 units • Core i5 • 4GB DDR3 • 250GB HDD", bundleRule: "Sold as a full lot of 5 units. Wholesale rate applies to the whole lot only.", flashDeal: { ribbon: "BULK DEAL", available: 12, sold: 8 } },
   // ---- ITEM 10 ----
-  { id: "10", imagePath: "", name: "Intel Core i7-4790 Processor LGA1150", price: 12500, oldPrice: 0, categories: ["cpu"], tag: "Single Part", graphic: "cpu",
+  { id: "10", imagePath: "core-i7-4790-cpu.jpg", name: "Intel Core i7-4790 Processor LGA1150", price: 12500, oldPrice: 0, categories: ["cpu"], tag: "Single Part", graphic: "cpu",
     specs: "Core i7-4790 • 4 cores / 8 threads • 3.6GHz • LGA1150", bundleRule: "Processor only. Cooler not included.", flashDeal: null },
   // ---- NAYA ITEM YAHAN PASTE KARAIN (is line ke upar) ----
 ];
