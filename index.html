@@ -284,7 +284,10 @@ const wn=digits(CONTACT.whatsappNumber);
 const SHOP={wa:wn.startsWith('0')?'92'+wn.slice(1):wn,phone:digits(CONTACT.phoneNumber),plus:LOCATION.plusCode,addr:LOCATION.locationAddress};
 const WARR=SETTINGS.warrantyText,TK='st_theme_'+LOOK.themeName;
 const MAP=(LOCATION.googleMapsLink||'').trim()||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(LOCATION.plusCode||LOCATION.locationAddress);
-const CATS=CATEGORIES.map(c=>[c.key,c.label,c.graphic]);
+/*const CATS=CATEGORIES.map(c=>[c.key,c.label,c.graphic]);*/
+/* const CATS=CATEGORIES.map(c=>[c.key,c.label,c.graphic]); */
+const CATS=CATEGORIES.map(c=>[c.key,c.label,c.graphic,imgSrc(c.imagePath)]);
+  
 const products=CATALOG.filter(p=>p.show!==false).map(p=>({id:String(p.id).replace(/[^\w-]/g,''),n:p.name,p:num(p.price),o:num(p.oldPrice),c:p.categories||[],t:p.tag||'',s:p.specs||'',a:p.graphic||'tower',img:imgSrc(p.imagePath),r:p.bundleRule||'',deal:p.flashDeal?{rb:p.flashDeal.ribbon,av:p.flashDeal.available,sd:p.flashDeal.sold}:null}));
 
 /* ===== helpers ===== */
@@ -329,7 +332,10 @@ const DUR=16099;let end=ls('st_end',0);
 function tick(){if(end<Date.now()){end=Date.now()+DUR*1000;W('st_end',end)}const s=Math.max(0,Math.floor((end-Date.now())/1000)),z=n=>String(n).padStart(2,'0');$('#cd').innerHTML=`<span>${z(s/3600|0)}h</span>:<span>${z(s/60%60|0)}m</span>:<span>${z(s%60)}s</span>`}
 
 /* ===== categories + catalog ===== */
-function rCats(){$('#cats').innerHTML=CATS.map(([k,l,a])=>`<button class="ct${cat==k?' on':''}" onclick="setCat('${k}')"><span class="vis">${art(a)}</span><span class="l">${l}</span></button>`).join('')}
+/*function rCats(){$('#cats').innerHTML=CATS.map(([k,l,a])=>`<button class="ct${cat==k?' on':''}" onclick="setCat('${k}')"><span class="vis">${art(a)}</span><span class="l">${l}</span></button>`).join('')}*/
+
+function rCats(){$('#cats').innerHTML=CATS.map(([k,l,a,im])=>`<button class="ct${cat==k?' on':''}" onclick="setCat('${k}')"><span class="vis">${im?`<img src="${esc(im)}" alt="${esc(l)}" loading="lazy" data-t="${a}" onerror="this.outerHTML=art(this.dataset.t)">`:art(a)}</span><span class="l">${l}</span></button>`).join('')}
+  
 function setCat(k){cat=cat==k?'all':k;rCats();rCat();go('cat')}
 function clr(){cat='all';q='';$('#q').value='';rCats();rCat()}
 function rCat(){
